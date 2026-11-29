@@ -8,7 +8,7 @@ for i in range(len(nums)):
 print(largest)
 
 
-nums=[2,3,55,55,1]
+nums=[2,3,35,55,1]
 largest=nums[0]
 second=nums[1]
 for i in range(len(nums)):
