@@ -23,7 +23,7 @@ sum=0
 for i in nums:
     sum=sum+i
 print(sum)
-num=int(input("enter your number:"))
+num=15
 i=2
 if num<=1:
     print("not prime")
