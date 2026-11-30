@@ -37,10 +37,12 @@ else:
     else:
         print("prime")
 
-nums= int(12345)
+num=12345
 sum=0
-for i in str(nums) :
-    sum=sum+int(i)
+while num >0:
+    r=num%10
+    sum= sum+r
+    num=num//10
 print(sum)
 
 
