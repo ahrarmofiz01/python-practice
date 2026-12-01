@@ -37,11 +37,18 @@ else:
     else:
         print("prime")
 
-num=int(input("enter number:"))
+num=900
 sum=0
 while num >0:
     r=num%10
     sum= sum+r
+    num=num//10
+print(sum)
+num=1234567
+sum=1
+while num >0:
+    r=num%10
+    sum= sum*r
     num=num//10
 print(sum)
 
