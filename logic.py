@@ -51,7 +51,12 @@ while num >0:
     sum= sum*r
     num=num//10
 print(sum)
-
+num=1234567
+sum=0
+for i in str(num):
+    if int(i)%2==0:
+        sum=sum+int(i)
+print(sum)
 
 
 
