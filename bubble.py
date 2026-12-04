@@ -8,7 +8,7 @@ for i in range(n):
             nums[j+1]=temp
 print(nums)
 #insertion sort
-nums=[5,2,1,9,1]
+nums=[5,0,0,1,9,1]
 n= len(nums)
 for i in range(1,n):
     key=nums[i]
